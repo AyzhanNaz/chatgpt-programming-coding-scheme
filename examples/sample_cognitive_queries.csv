@@ -1,0 +1,6 @@
+student_id,achievement_group,segment_index,submission_index,query_code,submitted_content_form,stage
+EX01,high,5,1,SKI,Traceback pasted with no framing beyond a request to fix it,intermediate
+EX01,high,5,2,MKI,Follow-up naming the two arrays involved and asking how their lengths relate,intermediate
+EX01,high,5,3,DKI,"Follow-up stating the student's own reading of the dimension mismatch, specifying the six-metric condition, and asking for the structural cause",intermediate
+EX01,high,9,1,MKI,Query naming the angle-calculation step and asking how it combines with the closing of the polygon,final
+EX01,high,9,2,DKI,"Query specifying the required tick placement, stating the attempted approach, and asking why it produces an offset",final

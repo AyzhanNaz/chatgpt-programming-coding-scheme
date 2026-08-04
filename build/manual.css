@@ -1,0 +1,47 @@
+@page { size: A4; margin: 22mm 20mm; }
+
+body {
+  font-family: "Liberation Serif", "Times New Roman", serif;
+  font-size: 10.5pt;
+  line-height: 1.45;
+  color: #111;
+  max-width: 100%;
+}
+
+h1 { font-size: 18pt; margin: 0 0 4pt 0; page-break-after: avoid; }
+h2 { font-size: 13pt; margin: 20pt 0 6pt 0; page-break-after: avoid;
+     border-bottom: 0.6pt solid #999; padding-bottom: 3pt; }
+h3 { font-size: 11pt; margin: 14pt 0 4pt 0; page-break-after: avoid; }
+
+p, li { orphans: 2; widows: 2; }
+
+code, kbd {
+  font-family: "Liberation Mono", "Courier New", monospace;
+  font-size: 9pt;
+  background: #f2f2f2;
+  padding: 0 2px;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 8pt 0 12pt 0;
+  font-size: 9pt;
+  page-break-inside: avoid;
+}
+th, td {
+  border: 0.5pt solid #999;
+  padding: 4pt 5pt;
+  text-align: left;
+  vertical-align: top;
+}
+th { background: #e8e8e8; font-weight: bold; }
+
+blockquote {
+  margin: 8pt 0;
+  padding: 4pt 10pt;
+  border-left: 2pt solid #999;
+  color: #333;
+}
+
+hr { border: 0; border-top: 0.5pt solid #bbb; margin: 14pt 0; }

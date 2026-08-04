@@ -1,0 +1,13 @@
+student_id,achievement_group,segment_index,start_time_s,end_time_s,start_time,end_time,duration_s,code,activity_observed,stage
+EX01,high,1,0,620,00:00:00,00:10:20,620,UT,Assignment brief in focus; scrolling through the six-metric requirement and the marking rubric; no characters entered in the editor,initial
+EX01,high,2,620,1460,00:10:20,00:24:20,840,RAM,Course-recommended Matplotlib notes and the polar-projection section of the library documentation in focus,initial
+EX01,high,3,1460,5100,00:24:20,01:25:00,3640,CP,"Editor pane in focus; data structure, angle calculation, and the first plotting call written; several intermediate executions within the episode",initial
+EX01,high,4,5100,5340,01:25:00,01:29:00,240,RCM,Console in focus after a failed run; scrolling within the traceback; selection tracking the reported line,initial
+EX01,high,5,5340,5620,01:29:00,01:33:40,280,PCM,Traceback text entered into the ChatGPT input field and submitted; three successive submissions within this episode,intermediate
+EX01,high,6,5620,6480,01:33:40,01:48:00,860,RF,ChatGPT response displayed and scrolled; no text transferred toward the IDE,intermediate
+EX01,high,7,6480,6960,01:48:00,01:56:00,480,CPC,Response code pasted into the editor and adapted to the existing variable names,intermediate
+EX01,high,8,6960,10420,01:56:00,02:53:40,3460,DP,"Editing following the failed execution; print statements inserted, edits targeting the lines named in the traceback",intermediate
+EX01,high,9,10420,10850,02:53:40,03:00:50,430,ANQ,"Natural-language query composed in the ChatGPT input field, no traceback or source pasted; two successive submissions",final
+EX01,high,10,10850,11790,03:00:50,03:16:30,940,RF,Second response displayed and scrolled; no transfer to the IDE,final
+EX01,high,11,11790,13850,03:16:30,03:50:50,2060,UPC,Previously written code inspected and scrolled without being edited,final
+EX01,high,12,13850,15900,03:50:50,04:25:00,2050,CRC,Rendered radial chart in focus; axis labels and the six plotted metrics compared against the assignment specification,final

@@ -1,0 +1,15 @@
+code,activity,srl_phase,theoretical_rationale,alternative_readings_not_adopted
+UT,Familiarization with the task,Planning,Students analyse task requirements and define goals prior to programming,Orientation without goal setting; compliance checking
+RAM,Use of supplemental materials,Planning / Monitoring,Students seek external resources to support understanding and strategy selection,Information foraging governed by access cost rather than by regulatory phase
+CP,Code implementation,Control,Students actively apply and regulate problem-solving strategies during coding,"Routine execution of an already-selected plan, involving no regulation"
+DP,Debugging,Monitoring / Control,Students evaluate programme behaviour and adjust strategies to resolve errors,Trial-and-error search without evaluation of programme behaviour
+UPC,Code structure analysis,Monitoring,Students inspect and evaluate the logic and structure of their solutions,Re-reading for orientation; locating a position in the file
+CRC,Output analysis,Monitoring / Reflection,Students evaluate whether produced output satisfies task requirements,Perceptual comparison against a model image without evaluative reasoning
+RCM,Analysis of system messages,Monitoring,Students interpret feedback from the programming environment,Perfunctory scanning for a line number prior to transfer to ChatGPT
+ANQ,Initiation of a new query,Planning / Control,Students formulate strategic requests to support problem-solving,Monitoring (checking an uncertain understanding); information seeking without regulatory intent
+PCM,Submission of error messages,Monitoring,Students seek clarification of identified problems and system feedback,Executive help-seeking: delegation of the diagnostic step rather than monitoring of it
+PPC,Submission of program code,Monitoring / Control,Students externalise their current solution state for evaluation and support,Cognitive offloading of solution evaluation to the external system
+RF,Analysis of ChatGPT responses,Monitoring / Reflection,Students evaluate and interpret AI-generated explanations and suggestions,Information seeking; uncertainty reduction; simple answer retrieval prior to copying
+CPC,Integration of proposed solutions,Control,Students implement external feedback into their programming activity,Uncritical transfer without evaluative comparison
+FC,Technical platform limitations,External condition,Represents contextual constraints rather than self-regulated learning activity,-
+IO,Interruption of learning activities,Off-task / Disengagement,Represents temporary disengagement from active self-regulated learning,Covert planning or reflection producing no observable trace

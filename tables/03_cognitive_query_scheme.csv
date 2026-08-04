@@ -1,0 +1,8 @@
+measurement_type,category,code,description,example_query,applied_in_present_study
+Cognitive inquiry,Unrelated to the task,IKI,Query unrelated to the current assignment,What qualities characterize an active student?,yes
+Cognitive inquiry,Surface level,SKI,Assignment-related query without personal reasoning,Provide code for plotting a radial chart in Python.,yes
+Cognitive inquiry,Intermediate level,MKI,Assignment-related query with partial analysis,How can NumPy and Matplotlib be used to plot a radial chart?,yes
+Cognitive inquiry,Deep level,DKI,Structured query with independent reasoning and specified conditions,"I need a radial chart for six metrics - explain how data structure, angle calculation, and plotting logic are connected, and provide a corrected executable version.",yes
+Feedback-related request,Surface-level reaction,SIC,"Brief agreement, disagreement, or assessment of a ChatGPT response",Please continue the explanation.,no - defined for reuse; no counts reported; outside the scope of the reported kappa
+Feedback-related request,Intermediate-level reaction,MIC,Evaluation of a response with a request for further clarification,What does the parameter linewidth = 2 represent in this code?,no - defined for reuse; no counts reported; outside the scope of the reported kappa
+Feedback-related request,Deep-level reaction,DIC,"Analysis of a response, identification of a specific issue, and request for detailed resolution","After running the suggested code, a ValueError about mismatched dimensions occurs. Please suggest a corrected version.",no - defined for reuse; no counts reported; outside the scope of the reported kappa
